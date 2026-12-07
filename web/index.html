@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智慧矿山管控平台 · 超大型砂石骨料露天矿</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">矿</div>
+        <div>
+          <div class="brand-title">智慧矿山管控平台</div>
+          <div class="brand-sub">SMART MINE COMMAND CENTER · 粤应急〔2026〕41号</div>
+        </div>
+      </div>
+      <div class="top-meta">
+        <span class="mine-badge" id="mineName">粤北超大型砂石骨料露天矿</span>
+        <span class="class-badge">Ⅰ类 · 引领示范</span>
+        <span class="clock" id="clock">--:--:--</span>
+        <span class="link-status" id="linkStatus"><i></i> 数据链路正常</span>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <div class="side-title">指挥导航</div>
+      <nav id="nav">
+        <button class="nav-item active" data-view="dashboard"><span class="ico">◈</span>综合驾驶舱</button>
+        <button class="nav-item" data-view="twin"><span class="ico">⬡</span>数字孪生态势</button>
+        <button class="nav-item" data-view="scene3d"><span class="ico">◫</span>加工区3D孪生</button>
+        <button class="nav-item" data-view="slope"><span class="ico">△</span>边坡立体监测</button>
+        <button class="nav-item" data-view="auto"><span class="ico">⚙</span>无人化作业</button>
+        <button class="nav-item" data-view="production"><span class="ico">▤</span>生产智能调度</button>
+        <button class="nav-item" data-view="line"><span class="ico">▦</span>生产线与质量管控</button>
+        <button class="nav-item" data-view="green"><span class="ico">♻</span>绿色低碳矿山</button>
+        <button class="nav-item" data-view="carbon"><span class="ico">↗</span>双碳与能耗</button>
+        <button class="nav-item" data-view="highend"><span class="ico">◇</span>高端装备与品质</button>
+        <button class="nav-item" data-view="decisions"><span class="ico">✦</span>智能决策中心</button>
+        <button class="nav-item" data-view="equipment"><span class="ico">▣</span>设备与车辆</button>
+        <button class="nav-item" data-view="iot"><span class="ico">⇄</span>设备接入管理</button>
+        <button class="nav-item" data-view="agents"><span class="ico">◎</span>多Agent协同中心</button>
+        <button class="nav-item" data-view="safety"><span class="ico">◉</span>人员与AI安全</button>
+        <button class="nav-item" data-view="video"><span class="ico">▶</span>视频监控接入</button>
+        <button class="nav-item" data-view="environment"><span class="ico">≋</span>环境监测</button>
+        <button class="nav-item" data-view="risk"><span class="ico">⚠</span>风险与隐患</button>
+        <button class="nav-item" data-view="emergency"><span class="ico">✚</span>应急指挥</button>
+        <button class="nav-item" data-view="archive"><span class="ico">▥</span>一矿一档与方案</button>
+        <button class="nav-item" data-view="admin"><span class="ico">▤</span>数据治理后台</button>
+        <button class="nav-item" data-view="compliance"><span class="ico">✓</span>指南符合度评估</button>
+      </nav>
+      <div class="side-foot">
+        <div class="side-foot-label">建设目标</div>
+        <div class="side-foot-value">机械化换人 · 自动化减人 · 智能化无人</div>
+        <div class="side-foot-bar"><i style="width:50%"></i></div>
+        <div class="side-foot-note">减员目标 50% ｜ 当前达成 <b id="sideReduction">--</b></div>
+      </div>
+    </aside>
+
+    <main class="content" id="view">
+      <div class="loading">正在装载矿山数据…</div>
+    </main>
+
+    <footer class="statusbar">
+      <span id="statusLeft">系统初始化中</span>
+      <span>数据来源：现场传感网关仿真接入 ｜ 契约兼容 OPC UA / MQTT / HTTP</span>
+      <span id="statusRight">SSE 实时推送</span>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js" defer onerror="window.__hlsCdnFailed=true"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

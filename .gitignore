@@ -1,0 +1,21 @@
+# Runtime data and local secrets
+data/*.db
+data/*.db-shm
+data/*.db-wal
+.env
+.env.*
+
+# Logs
+*.log
+server-out.log
+server-err.log
+
+# Browser verification artifacts
+.playwright-cli/
+*.yaml
+*.png
+
+# Dependencies and editor caches
+node_modules/
+.DS_Store
+Thumbs.db

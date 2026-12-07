@@ -1,0 +1,14 @@
+{
+  "name": "gd-sandstone-smart-mine",
+  "version": "1.0.0",
+  "description": "广东省超大型砂石骨料露天矿山智慧矿山管控平台 - 依据《广东省非煤矿山智能化建设三年行动方案（2026-2028年）》建设",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
